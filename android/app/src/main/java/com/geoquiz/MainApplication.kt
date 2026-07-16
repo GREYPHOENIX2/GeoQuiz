@@ -1,4 +1,4 @@
-package com.geoquiz
+package com.geoquizgradee12
 
 import android.app.Application
 import com.facebook.react.PackageList
